@@ -1,0 +1,11 @@
+# Core backend
+fastapi
+uvicorn[standard]
+
+# Google Gemini SDK
+google-genai
+
+# Data & settings
+pydantic
+python-dotenv
+typing-extensions
