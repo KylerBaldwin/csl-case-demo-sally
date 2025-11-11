@@ -16,33 +16,20 @@ A minimal cash-flow dashboard with AI insights and Sally, a trusted cash-flow co
 
 ### Requirements
 
-* Node with package manager (ex. npm) if you want to run the frontend separate
 * Python
-* A **Google AI Studio** API key (Gemini)
+* **Google AI Studio** API key (Gemini)
 
-### Clone & install
-
-```bash
-# frontend
-cd frontend
-npm install    
+### Clone & install  
 
 # backend
 ```bash
-cd ../poc
 python -m venv .venv
 . .venv/Scripts/activate  
 pip install -r requirements.txt
 ```
 
-### Build & serve with FastAPI
+### Serve FastAPI with Uvicorn
 
-* **Build UI**
-
-  ```bash
-  cd frontend
-  npm build
-  ```
 * **Serve with FastAPI** (if you’re not fronting with nginx):
   * Place `dist/` (Vite) or `build/` (CRA) where FastAPI can serve static files, or point FastAPI to it.
   * If keeping React’s asset system, prefer **public-root** paths (`/pnc-logo-rev.svg`).
